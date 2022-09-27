@@ -107,7 +107,7 @@ export default List;
 
 
 
-correct code : 
+correct code 🔢 
 
 import React, { useState, UseEffect, memo} from "react";
 import proptypes from "pro-types";
